@@ -1,0 +1,14 @@
+{
+  "name": "리턴즈FC",
+  "short_name": "리턴즈FC",
+  "description": "리턴즈FC 순위, 일정·결과, 기록, 예측",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#14110f",
+  "theme_color": "#14110f",
+  "lang": "ko",
+  "icons": [
+    { "src": "logos/returns.png", "sizes": "256x256", "type": "image/png", "purpose": "any" }
+  ]
+}
